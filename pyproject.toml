@@ -1,0 +1,24 @@
+[project]
+name = "pr-review-agent"
+version = "0.2.0"
+description = "Production-ready multi-agent PR code review assistant with tool calling"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langchain-community>=0.3.0",
+    "pygithub>=2.5.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "pydantic>=2.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+pr-review = "pr_review_agent.main:main"
+
+[dependency-groups]
+dev = []
